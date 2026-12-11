@@ -1,0 +1,32 @@
+:root{--bg:#FFF8EF;--ink:#2A1212;--mute:#6E5A52;--line:#EAD9C8;--soft:#FCE6CF;--acc:#A3122A;--sole:#F28C28}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32}
+a{color:var(--acc)}
+.testata{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(5vw,16px);border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--soft),var(--bg))}
+.testata img{height:40px;width:auto;display:block}
+.testata nav a{font-weight:600;font-size:15px;text-decoration:none;margin-left:18px}
+.iscriviti{background:var(--acc);color:#fff!important;text-decoration:none;padding:8px 14px;border-radius:999px}
+main{max-width:760px;margin:0 auto;padding:40px 20px 64px}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.15;font-weight:700}
+h1{font-size:clamp(32px,5vw,46px);margin:.2em 0 .4em}
+h2{font-size:26px;margin:1.8em 0 .5em}
+h3{font-size:21px}
+.rubrica{display:inline-block;font:700 13px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.meta{color:var(--mute);font-size:15px;margin-bottom:28px}
+.tab{overflow-x:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{background:var(--soft);font-weight:600}
+.galleria{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:28px 0;padding-bottom:6px}
+.galleria img{width:240px;height:auto;flex:none;scroll-snap-align:start;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+.box{background:var(--soft);border-radius:14px;padding:20px 22px;margin-top:40px}
+.box p{margin:0 0 10px}
+.voce a{display:grid;grid-template-columns:140px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.voce img{width:140px;height:auto;border-radius:8px;box-shadow:0 0 0 1px var(--line)}
+.voce h2{margin:.25em 0 .3em;font-size:24px}
+.voce p{margin:0 0 6px;color:var(--mute);font-size:16px}
+.voce time{font-size:14px;color:var(--mute)}
+.intro{font-size:20px;color:var(--mute);margin-bottom:12px}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);color:var(--mute);font-size:14px;text-align:center}
+@media (max-width:560px){.voce a{grid-template-columns:90px 1fr}.voce img{width:90px}.testata nav a:not(.iscriviti){display:none}}

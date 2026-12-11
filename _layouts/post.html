@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article>
+<span class="rubrica">{{ page.rubrica }}</span>
+<h1>{{ page.title }}</h1>
+<div class="meta">Redazione Sicilia Economics · {% include data.html d=page.date %}</div>
+{{ content }}
+{% if page.slide %}{% assign elenco = page.slide | split: ", " %}<div class="galleria" aria-label="Il carosello su Instagram">{% for s in elenco %}<img src="{{ s }}" alt="Slide {{ forloop.index }} del carosello" loading="lazy" width="1080" height="1350">{% endfor %}</div>{% endif %}
+</article>
+<div class="box"><p><strong>Ogni settimana un'analisi sull'economia siciliana</strong>, con i dati e i confronti con le regioni europee più simili.</p>
+<p><a class="iscriviti" href="{{ site.newsletter }}" rel="noopener">Iscriviti alla newsletter</a></p></div>

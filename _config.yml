@@ -1,0 +1,17 @@
+title: Sicilia Economics
+description: "Dati, confronti e idee per una Sicilia che sceglie meglio: dall'economia regionale alle filiere siciliane che competono nel mondo."
+url: https://siciliaeconomics.it
+lang: it_IT
+timezone: Europe/Rome
+permalink: /analisi/:slug/
+markdown: kramdown
+author: Redazione Sicilia Economics
+newsletter: https://sicilia-economics.kit.com/c301ea12fc
+instagram: https://www.instagram.com/sicilia.economics/
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+feed:
+  path: feed.xml
+exclude: [LEGGIMI.md]

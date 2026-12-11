@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% seo %}
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any">
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/stile.css">
+</head>
+<body>
+<header class="testata"><a href="/"><img src="/assets/logo.svg" alt="Sicilia Economics" width="188" height="40"></a>
+<nav><a href="/">Analisi</a><a href="{{ site.instagram }}" rel="noopener">Instagram</a><a class="iscriviti" href="{{ site.newsletter }}" rel="noopener">Newsletter</a></nav></header>
+<main>
+{{ content }}
+</main>
+<footer>Sicilia Economics · dati, confronti e idee per una Sicilia che sceglie meglio · <a href="/feed.xml">RSS</a></footer>
+</body>
+</html>

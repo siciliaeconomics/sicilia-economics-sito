@@ -1,0 +1,10 @@
+---
+layout: default
+title: Le analisi
+---
+<h1>Le analisi</h1>
+<p class="intro">{{ site.description }} L'ultima uscita è sempre in cima.</p>
+{% for p in site.posts %}
+<article class="voce"><a href="{{ p.url }}">{% if p.image %}<img src="{{ p.image }}" alt="" loading="lazy" width="1080" height="1350">{% endif %}
+<div><span class="rubrica">{{ p.rubrica }}</span><h2>{{ p.title }}</h2><p>{{ p.excerpt | strip_html | truncatewords: 40 }}</p>{% include data.html d=p.date %}</div></a></article>
+{% else %}<p>Le prime analisi arrivano a breve.</p>{% endfor %}
